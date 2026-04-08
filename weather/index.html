@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="body">
+        <div class="head">
+            <nav>
+            <img src="images/logo.svg" alt="" style="width: 100px;">
+
+           
+            <div class="units">
+                <img src="images/icon-units.svg" alt="" style="width: 18px;">
+                
+                <select class="drop">
+                    <option value=""></option>
+                    <option value="">Wind</option>
+                    <option value="">Humidity</option>
+                    <option value="">Temperature</option>
+                    <option value="">Precipitation</option>
+                </select>
+                <img src="images/icon-dropdown.svg" alt="" style="width: 14px;">
+            </div>
+        </nav>
+     
+
+        <h2>How's the sky looking today?</h2>
+
+        <div class="search">
+            <img src="images/icon-search.svg" class="icon" alt="" style="width: 18px;">
+            <input type="text"
+            placeholder="Search city...">
+            <button>Search</button>
+            
+        </div>
+    </div>
+    
+    <div class="container">
+        
+        <div class="berlin" style="grid-area: box1;">
+            <h3><strong>Berlin,Germany</strong></h3>
+            <p>Thursday Feb,2026</p>
+            <h2>20 &deg;</h2>
+            
+        </div>
+        
+        <div class="hourly" style="grid-area: box2;">
+            <div class="forecast">
+               <caption>Hourly Forecast </caption>
+
+               <!-- <select name="" id="dropdown">
+                   <option value=""></option>
+                   <option value="">Tuesday</option>
+                   <option value="">Wednesday</option>
+                   <option value="">Thursday</option>
+                   <option value="">Friday</option>
+                   <option value="">Saturday</option>
+                   <option value="">Sunday</option>
+                </select> -->
+            </div>
+            <div class="row">
+                <span>3pm</span>
+                <img src="images/icon-overcast.webp" alt="">
+                <span>20 &deg;</span>
+            </div>
+
+            <div class="row">
+                <span>4pm</span>
+                <img src="images/icon-partly-cloudy.webp" alt="">
+                <span>20 &deg;</span>
+            </div>
+            <div class="row">
+                <span>5pm</span>
+                <img src="images/icon-sunny.webp" alt="">
+                <span>19 &deg;</span>
+            </div>
+
+            <div class="row">
+                <span>6pm</span>
+                <img src="images/icon-overcast.webp">
+                <span>19 &deg;</span>
+            </div>
+
+            <div class="row">
+                <span>7pm</span>
+                <img src="images/icon-rain.webp" alt="">
+                <span>18 &deg;</span>
+            </div>
+
+            <div class="row">
+                <span>8pm</span>
+                <img src="images/icon-fog.webp" alt="">
+                <span>18 &deg;</span>
+            </div>
+
+            <div class="row">
+                <span>9pm</span>
+                <img src="images/icon-rain.webp" alt="">
+                <span>17 &deg;</span>
+            </div>
+
+            <div class="row">
+                <span>10pm</span>
+                <img src="images/icon-overcast.webp" alt="">
+                <span>17 &deg;</span>
+
+            </div>
+        </div>                                                             
+        
+        <div class="other" style="grid-area: box3;">
+            <div class="grid1">
+                <h4>Feels Like</h4>
+                <p><strong>18 &deg;</strong></p>
+            </div>
+
+            <div class="grid2">
+                <h4>Humidity</h4>
+                <p><strong>46%</strong></p>
+            </div>
+
+            <div class="grid3">
+                <h4>Wind</h4>
+                <p><Strong>14 km/h</Strong></p>
+            </div>
+
+            <div class="grid4">
+                <h4>Precipitation</h4>
+                <p><strong>0 mm</strong></p>
+            </div>
+
+        </div>
+
+        <!-- <h4>Daily Forecast</h4> -->
+        <div class="daily">
+            <div class="item"style="grid-template-areas: box-1;">
+                <h4>Tue</h4>
+                <img src="images/icon-drizzle.webp" alt="">
+                <h4>20&deg; 14 &deg; </h4>
+            </div>
+            <div class="item" style="grid-template-areas: box-2;">
+                <h4>Wed</h4>
+                <img src="images/icon-rain.webp" alt="">
+                <h4>20 &deg; 15 &deg; </h4>
+            </div>
+            <div class="item" style="grid-template-areas: box-3;">
+                <h4>Thu</h4>
+                <img src="images/icon-sunny.webp" alt="">
+                <h4>24  &deg; 14  &deg; </h4>
+            </div>
+            <div class="item" style="grid-template-areas: box-4;">
+                <h4>Fri</h4>
+                <img src="images/icon-partly-cloudy.webp" alt="">
+                <h4>25 &deg; 13  &deg; </h4>
+            </div>
+            <div class="item" style="grid-template-areas: box-5;">
+                <h4>Sat</h4>
+                <img src="images/icon-storm.webp" alt="">
+                <h4>21  &deg; 15 &deg; </h4>
+            </div>
+            <div class="item" style="grid-template-areas: box-6;">
+                <h4>Sun</h4>
+                <img src="images/icon-drizzle.webp" alt="">
+                <h4>25  &deg; 16  &deg; </h4>
+            </div>
+            <div class="item" style="grid-template-areas: box-7;">
+                <h4>Mon</h4>
+                <img src="images/icon-fog.webp" alt="">
+                <h4>24  &deg; 15 &deg; </h4>
+            </div>
+
+        </div>
+    </div>
+</div>
+    
+</body>
+</html>
